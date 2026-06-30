@@ -25,11 +25,6 @@
 
 ---
 
-## 📬 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/divyansh-gupta-017192367/)
-[![Email](https://img.shields.io/badge/Email-red?style=flat&logo=gmail)](mailto:divyanshgshah@mail.com)
-
----
 
 > *"Currently building projects at the intersection of AI and real-world impact."*
