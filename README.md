@@ -27,7 +27,7 @@
 
 ## 📬 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://linkedin.com/in/divyansh-gupta)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/divyansh-gupta-017192367/)
 [![Email](https://img.shields.io/badge/Email-red?style=flat&logo=gmail)](mailto:divyanshgshah@mail.com)
 
 ---
